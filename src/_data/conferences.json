@@ -115,18 +115,19 @@
     "verified": true
   },
   {
-    "name": "International ME/CFS Conference 2027 (Berlin)",
-    "dates": "May 2027; exact dates to be announced towards the end of 2026",
-    "start_date": "2027-05-01",
-    "date_precise": false,
-    "location": "Charité Fatigue Centre, Berlin, Germany",
+    "name": "PAIS Summit 2027, including the International ME/CFS and PAIS Conference (Berlin)",
+    "dates": "11–12 May 2027",
+    "start_date": "2027-05-11",
+    "date_precise": true,
+    "location": "Berlin, Germany (venue to be announced)",
     "format": "To be announced (2026 was hybrid)",
     "audience": "Patients & professionals",
-    "organiser": "Charité Fatigue Centrum & ME/CFS Research Foundation",
+    "organiser": "German Centres for Health Research (DZG), LongCARE and Charité Fatigue Centre, supported by the ME/CFS Research Foundation",
     "url": "https://mecfs-research.org/en/news-events/events-mecfsresearchfoundation/",
     "patient_access": "In past years: free online attendance, a German-language patient symposium, and free videos afterwards.",
     "verified": true,
-    "notes": "The organiser has confirmed May 2027 at the Charité Fatigue Centre. This is the field's largest meeting; 2026 had more than 7,300 participants."
+    "notes": "The programme includes the International ME/CFS and PAIS Conference 2027 and a public symposium in German. This is the field's largest meeting; 2026 had more than 7,300 participants.",
+    "end_date": "2027-05-12"
   },
   {
     "name": "Stanford / OMF Community Symposium on the Molecular Basis of ME/CFS 2027",
@@ -340,5 +341,35 @@
     "url": "https://solvecfs.org/march-15-is-international-long-covid-awareness-day/",
     "patient_access": "Held every year on 15 March.",
     "verified": true
+  },
+  {
+    "name": "Emerge Australia: NDIS Q&A",
+    "dates": "Wednesday 27 January 2027, 2pm AEDT (repeated Wednesday 24 March 2027)",
+    "start_date": "2027-01-27",
+    "date_precise": true,
+    "location": "Online",
+    "country": "Australia",
+    "format": "Online",
+    "audience": "Patients and carers in Australia",
+    "organiser": "Emerge Australia",
+    "url": "https://emerge.org.au/learn-with-emerge-australia-lea/",
+    "patient_access": "Free. Australia only. Registration required. Not recorded.",
+    "verified": true,
+    "notes": "Timely, because NDIS plan renewals start on 1 February 2027. See [ME/CFS and the NDIS](/support/ndis/)."
+  },
+  {
+    "name": "Emerge Australia: Disability Support Pension Q&A",
+    "dates": "Wednesday 24 February 2027, 2pm AEDT (repeated Wednesday 28 April 2027, 2pm AEST)",
+    "start_date": "2027-02-24",
+    "date_precise": true,
+    "location": "Online",
+    "country": "Australia",
+    "format": "Online",
+    "audience": "Patients and carers in Australia",
+    "organiser": "Emerge Australia",
+    "url": "https://emerge.org.au/learn-with-emerge-australia-lea/",
+    "patient_access": "Free. Australia only. Registration required. Not recorded.",
+    "verified": true,
+    "notes": "Emerge is also running PEM and pacing Q&A sessions on 4 February, 11 March, 15 April and 20 May 2027. See [Centrelink & the DSP](/support/centrelink/)."
   }
 ]

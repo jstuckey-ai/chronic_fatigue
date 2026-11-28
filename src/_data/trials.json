@@ -184,7 +184,34 @@
     "registry_id": "ACTRN12625001369415",
     "registry_url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12625001369415",
     "verified": true,
-    "notes": "The study website is taking **expressions of interest**. The registry still says \"Not yet recruiting\" (last updated June 2026), but its planned enrolment period runs until **1 December 2026**, so get in touch soon."
+    "notes": "The study website is taking **expressions of interest**. The registry still says \"Not yet recruiting\" (last updated June 2026), and its planned enrolment period ends on **1 December 2026**, so check with the team whether it's still open."
+  },
+  {
+    "id": "monash-effect",
+    "name": "EFFECT: fibre-enriched foods for Long COVID brain fog and fatigue (Monash University, Melbourne)",
+    "title": "EFFECT Trial: Evaluating Fermentable Fibre as a Long COVID Therapy",
+    "summary": "A small **placebo-controlled** Monash University trial. After a week on your usual diet, you eat two extra food items a day for 3 weeks. They contain either added fermentable fibre or a look-alike low-fibre placebo. You fill in short daily symptom surveys (about 5 minutes) and give stool and blood samples. The two visits to The Alfred in Melbourne are **optional**, so people outside Melbourne can take part.",
+    "intervention": "20 g a day of fermentable fibre (10 g inulin + 10 g resistant starch) added to two food items a day for 3 weeks, vs identical placebo items made with low-fibre rice flour",
+    "phase": "Randomised, double-blind, placebo-controlled pilot (target 40)",
+    "status": "recruiting",
+    "condition": "Long COVID",
+    "typeList": [
+      "Supplement trial"
+    ],
+    "countries": [
+      "Australia"
+    ],
+    "locations": "Monash University, The Alfred Centre, Melbourne VIC. Mostly done from home; the two on-site visits are optional.",
+    "eligibility": "Adults 18+ with Long COVID (symptoms for more than 3 months after COVID) who currently have brain fog and fatigue. Not eligible: immunosuppressive medicines; antibiotics in the past 2 months; a history of gut symptoms such as IBS; a vegan, vegetarian or other special diet; pregnancy or planning pregnancy; unable to speak or read English.",
+    "sponsor": "Monash University",
+    "contact_name": "Dr Jane Varney",
+    "contact_email": "jane.varney@monash.edu",
+    "contact_phone": "+61 412 944 848",
+    "contact_url": "https://www.monashfodmap.com/blog/long-covid-study/",
+    "registry_id": "ACTRN12624000356561",
+    "registry_url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12624000356561",
+    "verified": true,
+    "notes": "The registry (last updated June 2026) says 28 of 40 places were filled, so it may close soon. PEM isn't required. The effort involved is low."
   },
   {
     "id": "nalcovid",
@@ -295,7 +322,7 @@
   {
     "id": "recover-tlc",
     "name": "RECOVER-TLC: NIH Long COVID treatment trials",
-    "summary": "The US National Institutes of Health programme of Long COVID treatment trials. REVERSE-LC (above) is enrolling now. Three more are **expected to open later in 2026**: **Brave-LC** (low-dose naltrexone, ages 6–25), **Tame-LC** (semaglutide) and **Block-LC** (stellate ganglion block).",
+    "summary": "The US National Institutes of Health programme of Long COVID treatment trials. REVERSE-LC (above) is enrolling now. **Brave-LC** (low-dose naltrexone, ages 6–25) and **Block-LC** (stellate ganglion block) were registered in November 2026 and are listed separately below. A third, **Tame-LC** (semaglutide), hasn't been registered yet.",
     "intervention": "Several drugs and procedures",
     "phase": "Programme of randomised trials",
     "status": "not-yet",
@@ -308,7 +335,7 @@
       "United States"
     ],
     "locations": "Multiple US sites",
-    "eligibility": "Depends on the trial. Full criteria for the three new trials haven't been published yet.",
+    "eligibility": "Depends on the trial. Criteria for Tame-LC haven't been published yet.",
     "sponsor": "NIH / Foundation for the NIH",
     "contact_name": "RECOVER research team",
     "contact_email": "RECOVERresearch@duke.edu",
@@ -318,6 +345,60 @@
     "registry_url": "",
     "verified": true,
     "notes": ""
+  },
+  {
+    "id": "recover-brave-lc",
+    "name": "Brave-LC: low-dose naltrexone for Long COVID fatigue in young people aged 6–25 (US, NIH RECOVER-TLC)",
+    "title": "Brave-LC: A Phase 3 Randomized Double-blind, Placebo-controlled Trial to Evaluate the Efficacy of a 16-week Course of Low-dose Naltrexone to Reduce Fatigue Severity in Persons Aged 6 Through 25 Years With Long COVID",
+    "summary": "A large NIH **placebo-controlled** trial of **low-dose naltrexone (LDN)** taken daily for 16 weeks by **children, teenagers and young adults aged 6–25** with Long COVID fatigue. PEM is one of several extra symptoms that can qualify you, but it isn't required.",
+    "intervention": "Low-dose naltrexone once daily for 16 weeks, built up to 4.5 mg (or the highest dose tolerated), vs matching placebo",
+    "phase": "Phase 3, randomised, double-blind, placebo-controlled (target 1,300)",
+    "status": "not-yet",
+    "condition": "Long COVID",
+    "typeList": [
+      "Drug trial"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "locations": "13 US sites listed so far, including Kennedy Krieger (Baltimore), Columbia (New York), Rush (Chicago), Baylor (Houston) and Denver Health",
+    "eligibility": "Ages 6–25 with a documented COVID infection, new fatigue lasting at least 3 months, and at least one other qualifying symptom (PEM is one option). Not eligible: recent naltrexone or opioid use, among other exclusions.",
+    "sponsor": "NIAID, US National Institutes of Health · RECOVER-TLC",
+    "contact_name": "RECOVER central contact",
+    "contact_email": "RECOVERTLCHelp@mail.nih.gov",
+    "contact_phone": "+1 301 496 4000",
+    "contact_url": "https://clinicaltrials.gov/study/NCT07916259",
+    "registry_id": "NCT07916259",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07916259",
+    "verified": true,
+    "notes": "Registered November 2026; results expected after 2028. US only. It will be the largest placebo-controlled LDN trial so far."
+  },
+  {
+    "id": "recover-block-lc",
+    "name": "Block-LC: stellate ganglion block vs sham for Long COVID (US, NIH RECOVER-TLC)",
+    "title": "Block-LC: A Phase 2 Randomized, Single-blind, Sham-controlled Trial to Evaluate the Quality of Life and Symptom Severity After Stellate Ganglion Block Procedure in Persons 18-65 Years With Long COVID",
+    "summary": "An NIH trial of **stellate ganglion block** (an anaesthetic injection into nerves in the neck) compared with a **sham** procedure. The sham group can have the real procedure afterwards. You need at least two of fatigue, brain fog, dizziness on standing or **post-exertional malaise**. People whose ME/CFS began before COVID can't join.",
+    "intervention": "Ultrasound-guided stellate ganglion block (bupivacaine) vs a sham procedure with no medicine injected, followed by an open-label extension",
+    "phase": "Phase 2, randomised, participant-blinded, sham-controlled (target 272)",
+    "status": "not-yet",
+    "condition": "Long COVID",
+    "typeList": [
+      "Procedure"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "locations": "Oregon Health & Science University, Portland (the only site listed so far)",
+    "eligibility": "Adults 18–65 with Long COVID after a documented COVID infection and at least 2 of 4 main symptoms (fatigue, cognitive difficulty, orthostatic intolerance, PEM). Not eligible: ME/CFS or dysautonomia that began before COVID, among other exclusions.",
+    "sponsor": "NIAID, US National Institutes of Health · RECOVER-TLC",
+    "contact_name": "RECOVER central contact",
+    "contact_email": "RECOVERTLCHelp@mail.nih.gov",
+    "contact_phone": "+1 301 496 4000",
+    "contact_url": "https://clinicaltrials.gov/study/NCT07947901",
+    "registry_id": "NCT07947901",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07947901",
+    "verified": true,
+    "notes": "Registered November 2026; expected to start December 2026. US only. Stellate ganglion block is unproven for Long COVID, and repeated clinic visits are a lot of travel if you have PEM."
   },
   {
     "id": "pioneer",
@@ -370,7 +451,7 @@
     "registry_id": "NCT07714213",
     "registry_url": "https://clinicaltrials.gov/study/NCT07714213",
     "verified": true,
-    "notes": "Planned to start in October 2026, but the registry still showed it as not yet recruiting in mid-October. ME/CFS isn't a formal entry requirement."
+    "notes": "Planned to start in October 2026, but the registry (last updated July 2026) still lists it as not yet recruiting. Second contact: Dr Fabian Bösl, fabian.boesl@charite.de, +49 30 450 560 822. ME/CFS isn't a formal entry requirement."
   },
   {
     "id": "impact-charite",
@@ -474,7 +555,7 @@
     "registry_id": "NCT07317401",
     "registry_url": "https://clinicaltrials.gov/study/NCT07317401",
     "verified": true,
-    "notes": "The planned June 2026 start has passed, so check the current status with the team."
+    "notes": "The planned June 2026 start has passed and the registry hasn't been updated since May 2026, so check the current status with the team. Second contact: Mastaneh Nochi, nochi@clin.au.dk, +45 50 55 95 30."
   },
   {
     "id": "pem-groningen",
@@ -605,7 +686,7 @@
     "registry_id": "NCT06366724",
     "registry_url": "https://clinicaltrials.gov/study/NCT06366724",
     "verified": true,
-    "notes": "Recruiting until about September 2027; results expected after December 2027."
+    "notes": "Recruiting until about September 2027; results expected after December 2027. The study protocol was [published in *Trials*](https://doi.org/10.1186/s13063-026-09943-6) in August 2026."
   },
   {
     "id": "nih-effort",
@@ -652,7 +733,7 @@
     "sponsor": "University of California, San Francisco",
     "contact_name": "CHIIME program manager",
     "contact_email": "chiime@ucsf.edu",
-    "contact_phone": "",
+    "contact_phone": "(415) 502-2449",
     "contact_url": "",
     "registry_id": "NCT07227441",
     "registry_url": "https://clinicaltrials.gov/study/NCT07227441",
@@ -1050,7 +1131,7 @@
     "registry_id": "NCT06952413",
     "registry_url": "https://clinicaltrials.gov/study/NCT06952413",
     "verified": true,
-    "notes": "The registry was last updated April 2025."
+    "notes": "The registry was last updated in November 2026 and still lists the trial as recruiting."
   },
   {
     "id": "lingzhi-hk",
@@ -1076,7 +1157,7 @@
     "registry_id": "NCT06739720",
     "registry_url": "https://clinicaltrials.gov/study/NCT06739720",
     "verified": true,
-    "notes": "Uses a broad definition of CFS that doesn't require PEM."
+    "notes": "Uses a broad definition of CFS that doesn't require PEM. The registry still says recruiting, but also lists January 2026 as the actual primary completion date, so check with the team before applying."
   },
   {
     "id": "resetme",
