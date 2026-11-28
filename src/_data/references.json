@@ -3579,5 +3579,95 @@
   "url": "https://emerge.org.au/news/the-ndis-is-changing-what-you-need-to-know/",
   "type": "report",
   "note": "22 Oct 2026: plan managers from a government-approved list from 1 Oct 2027; support coordination changes from 1 Jul 2028; existing participants reassessed between Jan 2028 and Dec 2030"
+ },
+ "emerge-2026-ceo-report-november": {
+  "title": "The CEO Report: November 2026",
+  "author": "Emerge Australia",
+  "journal": null,
+  "year": 2026,
+  "url": "https://emerge.org.au/news/the-ceo-report-november-2026/",
+  "type": "report",
+  "note": "Tier 1 grant bid under the Chronic and Complex Conditions Framework unsuccessful; transitional federal funding for Patient Services to 30 June 2027; support services under review"
+ },
+ "ndis-2026-plan-renewals": {
+  "title": "Plan renewals starting from 1 February 2027",
+  "author": "National Disability Insurance Agency",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.ndis.gov.au/news/11762-plan-renewals-starting-1-february-2027",
+  "type": "guideline",
+  "note": "Plan renewals replace plan continuations; renewed plans run 12 months; 60 days' notice (70 if the end date is brought forward); all plans except new framework plans renewed or reassessed by 30 Sept 2027"
+ },
+ "ndis-2026-plan-management-panel": {
+  "title": "Work starts on commissioning NDIS plan management services",
+  "author": "National Disability Insurance Agency",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.ndis.gov.au/news/11769-work-starts-commissioning-ndis-plan-management-services",
+  "type": "guideline",
+  "note": "19 Nov 2026: request for information to 10 Dec 2026; panel selection from April 2027; six-month transition; participants can keep their current plan manager meanwhile"
+ },
+ "recover-2026-autonomic-ivig": {
+  "title": "Latest RECOVER-AUTONOMIC clinical trial results shared at 2026 AHA Scientific Sessions and AAS",
+  "author": "NIH RECOVER Initiative",
+  "journal": null,
+  "year": 2026,
+  "url": "https://recovercovid.org/news/latest-recover-autonomic-clinical-trial-results-shared-2026-aha-scientific-sessions-aas",
+  "type": "rct",
+  "note": "12 Nov 2026, conference results: 200 adults with severe post-COVID POTS; 9 months of IVIG no better than placebo; coordinated care no better than usual care; no effect sizes released"
+ },
+ "reeder-2026-recover-improvement": {
+  "title": "Timing of Long COVID Improvement in Prospectively Followed RECOVER-Adult Participants",
+  "author": "Reeder HT et al.",
+  "journal": "Annals of Internal Medicine",
+  "year": 2026,
+  "url": "https://doi.org/10.7326/ANNALS-25-05275",
+  "type": "observational",
+  "note": "1,019 adults with likely Long COVID at 12 months: 36% improved by 24 months and 50% by 36 months; 27% symptom-free by 36 months"
+ },
+ "biovie-2026-nice": {
+  "title": "BioVie presents new biomarker data highlighting biomarker-defined endotypes and neuropeptide Y response to bezisterim at the 4th Long COVID International Conference 2026",
+  "author": "BioVie Inc.",
+  "journal": null,
+  "year": 2026,
+  "url": "https://finviz.com/news/423074/biovie-presents-new-biomarker-data-highlighting-biomarker-defined-endotypes-and-neuropeptide-y-response-to-bezisterim-at-the-4th-long-covid-international-conference-2026",
+  "type": "news",
+  "note": "16 Nov 2026 press release: new exploratory blood-marker subgroups (67 and 44 of 203 people); trial not significant on any endpoint overall"
+ },
+ "azcue-2026-telerehab": {
+  "title": "Personalized cognitive and physical telerehabilitation in post-COVID-19 condition and ME/CFS: a pilot randomized controlled trial",
+  "author": "Azcue N et al.",
+  "journal": "Acta Psychologica",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.actpsy.2026.108116",
+  "type": "rct",
+  "note": "79 people, 16 weeks of home cognitive and motor training vs standard care: no between-group difference after correction for multiple comparisons"
+ },
+ "ctgov-recover-brave-lc": {
+  "title": "Brave-LC: low-dose naltrexone vs placebo for Long COVID fatigue in persons aged 6 through 25 years (NCT07916259)",
+  "author": "NIAID / RECOVER-TLC",
+  "journal": "ClinicalTrials.gov",
+  "year": 2026,
+  "url": "https://clinicaltrials.gov/study/NCT07916259",
+  "type": "registry",
+  "note": "Phase 3, target 1,300, 16 weeks; not yet recruiting; first posted 4 Nov 2026"
+ },
+ "ctgov-recover-block-lc": {
+  "title": "Block-LC: stellate ganglion block vs sham in persons 18-65 years with Long COVID (NCT07947901)",
+  "author": "NIAID / RECOVER-TLC",
+  "journal": "ClinicalTrials.gov",
+  "year": 2026,
+  "url": "https://clinicaltrials.gov/study/NCT07947901",
+  "type": "registry",
+  "note": "Phase 2, target 272; not yet recruiting; estimated start 9 Dec 2026"
+ },
+ "anzctr-monash-effect": {
+  "title": "EFFECT Trial: Evaluating Fermentable Fibre as a Long COVID Therapy (ACTRN12624000356561)",
+  "author": "Monash University",
+  "journal": "ANZCTR",
+  "year": 2024,
+  "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12624000356561",
+  "type": "registry",
+  "note": "Placebo-controlled fibre-food pilot for Long COVID brain fog and fatigue; target 40, 28 enrolled; recruiting (last updated 11 Jun 2026)"
  }
 }
