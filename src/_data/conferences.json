@@ -24,10 +24,10 @@
     "format": "Hybrid",
     "audience": "Long COVID",
     "organiser": "NIH RECOVER-TLC / Foundation for the NIH",
-    "url": "https://recovercovid.org/news/recover-mid-year-2026-progress-and-whats-ahead",
+    "url": "https://recovercovid.org/news/recover-researchers-share-science-3rd-annual-recover-tlc-workshop",
     "patient_access": "Online or in person. Includes input from people with lived experience.",
     "verified": true,
-    "notes": "Updates on the NIH Long COVID treatment trials, several of which are relevant to ME/CFS."
+    "notes": "The link goes to RECOVER's short written summary (December 2026). We haven't found a recording."
   },
   {
     "name": "SIGNAL Study webinar: home-based treatments in ME/CFS and Long COVID research",
@@ -120,13 +120,13 @@
     "start_date": "2027-05-11",
     "date_precise": true,
     "location": "Berlin, Germany (venue to be announced)",
-    "format": "To be announced (2026 was hybrid)",
-    "audience": "Patients & professionals",
+    "format": "Hybrid",
+    "audience": "Online: everyone. In person: by invitation",
     "organiser": "German Centres for Health Research (DZG), LongCARE and Charité Fatigue Centre, supported by the ME/CFS Research Foundation",
-    "url": "https://mecfs-research.org/en/news-events/events-mecfsresearchfoundation/",
-    "patient_access": "In past years: free online attendance, a German-language patient symposium, and free videos afterwards.",
+    "url": "https://pais-summit.org/en",
+    "patient_access": "Yes, online. The opening, the ME/CFS and PAIS conference and the closing session will be **livestreamed free**. In-person places in Berlin are by invitation and ticketed. Registration opens in February 2027.",
     "verified": true,
-    "notes": "The programme includes the International ME/CFS and PAIS Conference 2027 and a public symposium in German. This is the field's largest meeting; 2026 had more than 7,300 participants.",
+    "notes": "Opening speakers are Akiko Iwasaki (Yale) and Uta Behrends (Munich). Two specialist symposia (DZG and LongCARE) are in person only. This is the field's largest meeting; 2026 had more than 7,300 participants.",
     "end_date": "2027-05-12"
   },
   {
@@ -167,7 +167,8 @@
     "url": "https://www.omf.ngo/from-ronald-w-davis-phd-community-symposium-on-the-molecular-basis-of-me-cfs/",
     "patient_access": "Free.",
     "verified": true,
-    "notes": "OMF says the recording will be posted to its YouTube channel."
+    "notes": "Every recorded talk and the closing discussion are now free on YouTube.",
+    "recordings_url": "https://www.omfcanada.ngo/2026-stanford-community-symposium-recordings/"
   },
   {
     "name": "ME Group Australia: Severe ME Month webinar",

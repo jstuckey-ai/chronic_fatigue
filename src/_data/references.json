@@ -3347,15 +3347,6 @@
   "type": "guideline",
   "note": "'deconditioning is also harmful'; 'when patients improve, activities can be cautiously increased with monitoring'"
  },
- "norway-draft-2026": {
-  "title": "National guideline for long-term fatigue including ME/CFS (consultation draft)",
-  "author": "Helsedirektoratet (Norwegian Directorate of Health)",
-  "journal": null,
-  "year": 2026,
-  "url": "https://www.helsedirektoratet.no/retningslinjer/utmattelse-langvarig-utmattelse-inkl.me-cfs-horingsutkast/utredning-behandling-og-oppfolging",
-  "type": "guideline",
-  "note": "Recommends individualised 'activity regulation', not rigid fixed stepwise increases; final version not yet published"
- },
  "dutch-hc-2018": {
   "title": "ME/CFS: advisory report",
   "author": "Health Council of the Netherlands",
@@ -3669,5 +3660,140 @@
   "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12624000356561",
   "type": "registry",
   "note": "Placebo-controlled fibre-food pilot for Long COVID brain fog and fatigue; target 40, 28 enrolled; recruiting (last updated 11 Jun 2026)"
+ },
+ "aihw-2026-burden-of-disease": {
+  "title": "Australian Burden of Disease Study 2026",
+  "author": "Australian Institute of Health and Welfare",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.aihw.gov.au/reports/burden-of-disease/australian-burden-of-disease-study-2026/contents/summary",
+  "type": "report",
+  "note": "Released 10 Dec 2026. ME/CFS ranked 16th (females) and 20th (males) for non-fatal burden; first national estimate since 2003"
+ },
+ "hohberger-2026-bc007-followup": {
+  "title": "Beyond the reCOVer trial: nine-month functional outcomes after rovunaptabin (BC007) in post-COVID syndrome: a prospective cohort study",
+  "author": "Hohberger B, Smit A et al.",
+  "journal": "medRxiv",
+  "year": 2026,
+  "url": "https://doi.org/10.64898/2026.11.24.26368572",
+  "type": "controlled",
+  "note": "Preprint. 24 treated vs 64 untreated, not randomised; adjusted Bell score difference 9.7 points (95% CI 1.8–17.6)"
+ },
+ "dooms-2026-immune-brain": {
+  "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
+  "author": "Dooms Y, Qiu L et al.",
+  "journal": "medRxiv",
+  "year": 2026,
+  "url": "https://doi.org/10.64898/2026.12.06.26369760",
+  "type": "observational",
+  "note": "Preprint. 117 people with ME/CFS vs 56 healthy; no group-level neuroinflammation on TSPO PET (subsample) or MR spectroscopy"
+ },
+ "huynh-2026-mri-machine-learning": {
+  "title": "Assessment of supervised machine learning approaches for distinguishing ME/CFS from healthy controls using MRI-derived brain features",
+  "author": "Huynh TH, Barnden L, Marshall-Gradisnik S et al.",
+  "journal": "Frontiers in Neurology",
+  "year": 2026,
+  "url": "https://doi.org/10.3389/fneur.2026.1906190",
+  "type": "observational",
+  "note": "106 ME/CFS vs 67 controls; best model 79% accurate (95% CI 72–87%); internal cross-validation only"
+ },
+ "mancini-2026-blood-volume": {
+  "title": "Cardiopulmonary Exercise Performance in Patients with Chronic Fatigue Syndrome: The Importance of Blood Volume Status",
+  "author": "Mancini DM, Cook DB, Natelson BH et al.",
+  "journal": "Journal of Clinical Medicine",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/jcm15239192",
+  "type": "rct",
+  "note": "Low-blood-volume patients, saline vs sham: peak VO2 +1.7 mL/kg/min (p=0.051, not significant); heart output improved"
+ },
+ "stimulate-icp-2026": {
+  "title": "Efficacy and safety of rivaroxaban, colchicine, and famotidine-loratadine with specialist supportive clinical care for fatigue in patients with post-COVID-19 condition in the UK",
+  "author": "STIMULATE-ICP consortium",
+  "journal": "The Lancet Infectious Diseases",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/S1473-3099(26)00242-2",
+  "type": "rct",
+  "note": "Open-label, n=778. Colchicine −1.49 and famotidine–loratadine −1.48 points on a 10–50 fatigue scale at 12 weeks; no difference at 24 weeks"
+ },
+ "chew-2026-ensitrelvir-long-covid": {
+  "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19",
+  "author": "Chew KW et al.",
+  "journal": "Antimicrobial Agents and Chemotherapy",
+  "year": 2026,
+  "url": "https://doi.org/10.1128/aac.00036-26",
+  "type": "rct",
+  "note": "n=1,888. Long COVID symptoms at weeks 12 and 24: 22.9% ensitrelvir vs 22.7% placebo"
+ },
+ "seton-2026-light-me-up": {
+  "title": "Light ME Up: A single-arm open-label feasibility study assessing photobiomodulation (PBM) therapy for Myalgic Encephalomyelitis (ME)",
+  "author": "Seton KA et al.",
+  "journal": "medRxiv",
+  "year": 2026,
+  "url": "https://doi.org/10.64898/2026.12.14.26370427",
+  "type": "open",
+  "note": "Preprint. 29 adults, 14 days of home 670 nm red light, no control group; 69% completed all treatment days"
+ },
+ "eqt-2026-mason-foundation": {
+  "title": "Mason Foundation commits $1.25 million to new ME/CFS research",
+  "author": "Equity Trustees",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.eqt.com.au/mediacentre/2026/12/07/mason-foundation-commits-1-25-million-to-new-me-cfs-research",
+  "type": "news",
+  "note": "7 Dec 2026: three Australian projects starting in 2027, plus a national research summit"
+ },
+ "helsedirektoratet-2026-postinfectious-fatigue": {
+  "title": "National guideline for post-infectious fatigue and ME/CFS (in Norwegian)",
+  "author": "Helsedirektoratet (Norwegian Directorate of Health)",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.helsedirektoratet.no/retningslinjer/postinfeksios-utmattelse-og-me-cfs/behandling",
+  "type": "guideline",
+  "note": "Published 15 Dec 2026. Individually adapted activity and rest, not only rigid fixed stepwise increases; no specific medicine supported by research"
+ },
+ "ndis-2026-price-plan-pause": {
+  "title": "NDIS price cap and plan pause",
+  "author": "Butler M, McAllister J (Australian Government)",
+  "journal": null,
+  "year": 2026,
+  "url": "https://ndis.gov.au/news/ndis-price-cap-and-plan-pause",
+  "type": "report",
+  "note": "11 Dec 2026: plan indexation paused and price caps frozen for 2027–28 (Supported Independent Living exempt)"
+ },
+ "ndis-2026-pricing-changes": {
+  "title": "Changes to NDIS pricing",
+  "author": "NDIS",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.ndis.gov.au/news/changes-ndis-pricing",
+  "type": "report",
+  "note": "Updated 21 Dec 2026: what the price and plan pause means for participants; lower limits for unregistered providers from 1 Jan 2027"
+ },
+ "dss-2026-january-indexation": {
+  "title": "Payment boost for students, young job seekers and carers",
+  "author": "Department of Social Services ministers",
+  "journal": null,
+  "year": 2026,
+  "url": "https://ministers.dss.gov.au/media-releases/19526",
+  "type": "report",
+  "note": "6 Dec 2026: Carer Allowance, Youth Allowance, Youth DSP, Mobility Allowance and others rise 3.9% on 1 Jan 2027"
+ },
+ "emerge-2026-ceo-report-december": {
+  "title": "The CEO Report: December 2026",
+  "author": "Emerge Australia",
+  "journal": null,
+  "year": 2026,
+  "url": "https://emerge.org.au/news/the-ceo-report-december-2026/",
+  "type": "report",
+  "note": "Closed 21 Dec 2026 to 4 Jan 2027, limited capacity to the end of January; funding secured to 30 June 2027"
+ },
+ "nhmrc-mecfs-communication": {
+  "title": "ME/CFS guidelines: communication",
+  "author": "NHMRC",
+  "journal": null,
+  "year": 2026,
+  "url": "https://nhmrc.gov.au/health-advice/me-cfs/communication",
+  "type": "report",
+  "note": "Draft for consultation by late 2027 or early 2028; publication anticipated mid-2028"
  }
 }

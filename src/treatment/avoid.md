@@ -54,7 +54,7 @@ Some Australian clinics still describe graded exercise as well supported by evid
 | US ME/CFS Clinician Coalition (2021) | Calls GET an "outdated standard of care"{% ref "bateman-2021" %} |
 | Netherlands Health Council (2018) | "No reason to recommend" GET{% ref "dutch-hc-2018" %} |
 | Germany IQWiG (2023) | Benefits and harms can't be weighed{% ref "iqwig-2023" %} |
-| Norway (2026 draft) | Individualised "activity regulation", not rigid increases{% ref "norway-draft-2026" %} |
+| Norway (December 2026) | Individually adapted activity and rest. Increases are tried gradually and cut back if PEM or a marked worsening follows, not just a rigid step-by-step plan. More open to gradual increases and CBT-style strategies than NICE{% ref "helsedirektoratet-2026-postinfectious-fatigue" %} |
 | WHO (Long COVID) | Pacing if post-exertional symptoms; exercise only if absent{% ref "who-pcc-guideline" %} |
 | Australia RACP (2002) | Graded exercise "may be effective" (out of date){% ref "racp-2002" %} |
 | Emerge Australia | GET not effective when PEM is present; gentle movement may suit some people{% ref "emerge-exercise" %} |

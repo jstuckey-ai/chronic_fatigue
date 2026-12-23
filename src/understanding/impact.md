@@ -16,7 +16,10 @@ brief:
 | **Worldwide** | A 2020 meta-analysis of 46 studies put prevalence at roughly 0.4–0.7% of people, which means **tens of millions** worldwide; advocacy groups cite 17–24 million before COVID-19. Long COVID has added substantially to that.{% ref "lim-2020-cpet", "solve-about" %} |
 | **United States** | 836,000 to 2.5 million people (Institute of Medicine, 2015); the CDC now says up to 3.3 million{% ref "iom-2015", "cdc-mecfs" %} |
 | **Australia** | The NHMRC estimates 0.2–1% of the population, or **48,000 to 250,000 people**{% ref "nhmrc-mecfs" %} |
+| **Share of Australia's illness burden** | Among the **top 20 causes of non-fatal burden** in 2026: 16th for women and girls, 20th for men and boys{% ref "aihw-2026-burden-of-disease" %} |
 | **Undiagnosed** | The Institute of Medicine estimated 84–91% of people with ME/CFS had not been diagnosed; in one US study only 16% of people meeting criteria had a diagnosis{% ref "iom-2015", "solomon-2004" %} |
+
+The burden ranking comes from the Australian Institute of Health and Welfare (AIHW), which in December 2026 counted ME/CFS in its national Burden of Disease Study for the first time since 2003. "Non-fatal burden" means healthy life lost to living with an illness. The AIHW says its estimate has limitations: the data don't capture post-exertional malaise well, may miss the most severely ill, and come from before COVID-19.{% ref "aihw-2026-burden-of-disease" %}
 
 These numbers are estimates. ME/CFS is under-diagnosed, and counting it depends on which diagnostic criteria are used. Around **one in four** people with ME/CFS are housebound or bedbound at some point.{% ref "iom-2015", "pendergrast-2016" %} The economic cost to Australia has been estimated at between $1.4 billion and $14.5 billion a year.{% ref "zhao-2023", "close-2020" %}
 

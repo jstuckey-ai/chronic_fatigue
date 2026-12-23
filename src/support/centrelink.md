@@ -2,7 +2,7 @@
 title: Centrelink & the Disability Support Pension
 seoTitle: "ME/CFS and Centrelink: DSP, JobSeeker & Carer Payments"
 description: How the Disability Support Pension works for ME/CFS in Australia, what evidence you need, JobSeeker with a medical exemption, carer payments, and where to get free help if you're refused.
-reviewed: 2026-09-30
+reviewed: 2026-12-23
 brief:
   - '**ME/CFS is named in the DSP rules.** The official Impairment Tables list it under Table 1 (physical exertion and stamina) and Table 7 (brain function), and the descriptors are built around post-exertional malaise.'
   - 'To get DSP you need a condition that is **diagnosed, reasonably treated and stabilised**, likely to last more than 2 years, rated at **20 or more points**, and stopping you working **15 hours a week**.'
@@ -76,7 +76,7 @@ Maximum fortnightly rates from 20 September 2026 (basic rate plus supplements):{
 | Single, under 21, living at home | $581.50 (under 18) or $645.00 (18–20), plus supplements |
 | Single, under 21, independent | $839.80 plus supplements |
 
-Under-21 rates include the Youth Disability Supplement.{% ref "sa-yds" %} Parents' income doesn't affect DSP.
+Under-21 rates include the Youth Disability Supplement.{% ref "sa-yds" %} Youth DSP rates **rise 3.9% on 1 January 2027**.{% ref "dss-2026-january-indexation" %} Parents' income doesn't affect DSP.
 
 **Income test:** singles can earn up to $226 a fortnight with no reduction, then lose 50 cents per dollar; couples $396 combined, then 25 cents each. Payment cuts out at about $2,701 a fortnight for a single person.{% ref "sa-dsp-income" %}
 **Assets test:** the family home is exempt. Full pension up to $333,000 (single homeowner) or $600,000 (non-homeowner); it reduces above that.{% ref "sa-dsp-assets" %}
@@ -143,14 +143,14 @@ If you're waiting for DSP, or don't qualify yet, **JobSeeker Payment** (22 to Ag
 - If you can't manage 8 hours a week, you get a **temporary incapacity exemption** from job-search requirements. Since 1 January 2025 a single certificate can cover **up to 24 months**.{% ref "sa-jobseeker-medcert" %} Keep meeting requirements until the exemption is approved.
 - If you're assessed as having a **partial capacity to work** of under 15 hours a week, you get a higher JobSeeker rate and an automatic Pensioner Concession Card.{% ref "ssg-1-1-p-65", "sa-pcc" %}
 
-**Rates from 20 September 2026 (per fortnight):** JobSeeker single $824.90; single with partial capacity under 15 hours $883.30; partnered $755.10 each.{% ref "sa-jobseeker-rates" %} Youth Allowance ranges from $418.90 (under 18, at home) to $677.20 (away from home), and the Youth Disability Supplement of up to $162.60 can be added for under-22s with a disability.{% ref "sa-ya-rates", "sa-yds" %}
+**Rates from 20 September 2026 (per fortnight):** JobSeeker single $824.90; single with partial capacity under 15 hours $883.30; partnered $755.10 each.{% ref "sa-jobseeker-rates" %} Youth Allowance ranges from $418.90 (under 18, at home) to $677.20 (away from home), and the Youth Disability Supplement of up to $162.60 can be added for under-22s with a disability.{% ref "sa-ya-rates", "sa-yds" %} Youth Allowance **rises 3.9% on 1 January 2027**.{% ref "dss-2026-january-indexation" %}
 
 ## Payments for carers
 
 If someone provides constant care for you, they may be eligible for:
 
 - **Carer Payment:** an income-support payment at the pension rate ($1,237.70 single, $933.00 each partnered) for someone who provides "constant care", roughly a working day's worth, to a person needing care for at least 6 months. Both people must meet income and assets tests. The carer can work or study up to 100 hours per four weeks.{% ref "sa-carer-payment", "sa-carer-payment-rates" %}
-- **Carer Allowance:** $162.60 a fortnight, not taxable, no assets test, for caring for someone who needs care for at least 12 months. Family income must be under $250,000.{% ref "sa-carer-allowance", "sa-carer-allowance-rates" %}
+- **Carer Allowance:** $162.60 a fortnight (**rising 3.9% on 1 January 2027**{% ref "dss-2026-january-indexation" %}), not taxable, no assets test, for caring for someone who needs care for at least 12 months. Family income must be under $250,000.{% ref "sa-carer-allowance", "sa-carer-allowance-rates" %}
 - An annual **Carer Supplement** is paid with both.
 
 See also [For family & carers](/living/family/).
@@ -162,7 +162,7 @@ See also [For family & carers](/living/family/).
 | **Pensioner Concession Card**{% ref "sa-pcc" %} | Automatic with DSP or Carer Payment, and with JobSeeker if you have a partial capacity to work. Cheaper medicines, bulk-billed doctors, and state concessions on utilities, transport and rates. |
 | **Health Care Card**{% ref "sa-hcc" %} | Automatic with JobSeeker or Youth Allowance. Cheaper PBS medicines and some concessions. |
 | **Rent Assistance**{% ref "sa-rent" %} | Up to $223.80 a fortnight for a single renter paying $456.20 or more, paid with DSP, JobSeeker and others. |
-| **Mobility Allowance**{% ref "sa-mobility" %} | $122.80–$171.70 a fortnight if you can't use public transport without a lot of help and need to travel for work, study or job-seeking. |
+| **Mobility Allowance**{% ref "sa-mobility" %} | $122.80–$171.70 a fortnight if you can't use public transport without a lot of help and need to travel for work, study or job-seeking. Rises 3.9% on 1 January 2027.{% ref "dss-2026-january-indexation" %} |
 | **Essential Medical Equipment Payment**{% ref "sa-emep" %} | $203 a year towards energy costs for medical heating/cooling or equipment, if you hold a concession card. |
 | **NDIS** | Separate from Centrelink. See [ME/CFS and the NDIS](/support/ndis/). |
 

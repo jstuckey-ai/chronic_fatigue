@@ -16,7 +16,7 @@
     ],
     "locations": "Barwon Health, Geelong VIC; Swinburne University, Hawthorn VIC",
     "eligibility": "Age 18+, meets the **Canadian Consensus Criteria** for ME/CFS, and has a current treating doctor. Not eligible: pregnancy or breastfeeding, severe kidney disease, Parkinson's or other movement disorders (including restless legs), MAOI medications, or being in another trial.",
-    "sponsor": "Deakin University (IMPACT) · funded by the NHMRC",
+    "sponsor": "Deakin University (IMPACT) · funded by the NHMRC, with extra funding from the Mason Foundation from 2027",
     "contact_name": "TRI-ME study team",
     "contact_email": "TRI-ME@deakin.edu.au",
     "contact_phone": "0482 869 599",
@@ -51,7 +51,7 @@
     "registry_id": "ACTRN12624001162505",
     "registry_url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=387311",
     "verified": true,
-    "notes": "NCNED told us recruitment would open on **18 October 2026**; the ANZCTR registry hasn't been updated yet. To take part, join the [NCNED research registry](https://redcap.link/NCNEDresearchregistry) or contact the team. The general NCNED line, (07) 5678 9283 or ncned@griffith.edu.au, can also help."
+    "notes": "NCNED told us recruitment would open on **18 October 2026**; the ANZCTR registry still says \"Not yet recruiting\" (checked December 2026), so confirm with the team that it's open. To take part, join the [NCNED research registry](https://redcap.link/NCNEDresearchregistry) or contact the team. The general NCNED line, (07) 5678 9283 or ncned@griffith.edu.au, can also help."
   },
   {
     "id": "ncned-studies",
@@ -184,7 +184,7 @@
     "registry_id": "ACTRN12625001369415",
     "registry_url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12625001369415",
     "verified": true,
-    "notes": "The study website is taking **expressions of interest**. The registry still says \"Not yet recruiting\" (last updated June 2026), and its planned enrolment period ends on **1 December 2026**, so check with the team whether it's still open."
+    "notes": "Recruiting since October 2026, with 3 of 100 people enrolled so far. Enrolment is planned to stay open until **26 February 2027** (registry, updated 4 December 2026)."
   },
   {
     "id": "monash-effect",
@@ -317,12 +317,12 @@
     "registry_id": "NCT06631287",
     "registry_url": "https://clinicaltrials.gov/study/NCT06631287",
     "verified": true,
-    "notes": "Results expected 2027."
+    "notes": "Results aren't expected before mid-2028: the registry says main data collection finishes in May 2028."
   },
   {
     "id": "recover-tlc",
     "name": "RECOVER-TLC: NIH Long COVID treatment trials",
-    "summary": "The US National Institutes of Health programme of Long COVID treatment trials. REVERSE-LC (above) is enrolling now. **Brave-LC** (low-dose naltrexone, ages 6–25) and **Block-LC** (stellate ganglion block) were registered in November 2026 and are listed separately below. A third, **Tame-LC** (semaglutide), hasn't been registered yet.",
+    "summary": "The US National Institutes of Health programme of Long COVID treatment trials. REVERSE-LC (above) is enrolling now. **Brave-LC** (low-dose naltrexone, ages 6–25), **Block-LC** (stellate ganglion block) and **Tame-LC** (semaglutide, ages 12–70) were registered in November 2026 and are listed separately below. None of the three had opened by 18 December 2026.",
     "intervention": "Several drugs and procedures",
     "phase": "Programme of randomised trials",
     "status": "not-yet",
@@ -335,7 +335,7 @@
       "United States"
     ],
     "locations": "Multiple US sites",
-    "eligibility": "Depends on the trial. Criteria for Tame-LC haven't been published yet.",
+    "eligibility": "Depends on the trial. See the separate listings.",
     "sponsor": "NIH / Foundation for the NIH",
     "contact_name": "RECOVER research team",
     "contact_email": "RECOVERresearch@duke.edu",
@@ -361,17 +361,17 @@
     "countries": [
       "United States"
     ],
-    "locations": "13 US sites listed so far, including Kennedy Krieger (Baltimore), Columbia (New York), Rush (Chicago), Baylor (Houston) and Denver Health",
+    "locations": "12 US sites listed so far, including Kennedy Krieger (Baltimore), Columbia (New York), Rush (Chicago), Brigham and Women's (Boston) and Denver Health",
     "eligibility": "Ages 6–25 with a documented COVID infection, new fatigue lasting at least 3 months, and at least one other qualifying symptom (PEM is one option). Not eligible: recent naltrexone or opioid use, among other exclusions.",
     "sponsor": "NIAID, US National Institutes of Health · RECOVER-TLC",
     "contact_name": "RECOVER central contact",
     "contact_email": "RECOVERTLCHelp@mail.nih.gov",
-    "contact_phone": "+1 301 496 4000",
+    "contact_phone": "+1 301 761 7948",
     "contact_url": "https://clinicaltrials.gov/study/NCT07916259",
     "registry_id": "NCT07916259",
     "registry_url": "https://clinicaltrials.gov/study/NCT07916259",
     "verified": true,
-    "notes": "Registered November 2026; results expected after 2028. US only. It will be the largest placebo-controlled LDN trial so far."
+    "notes": "Registered November 2026; now expected to start in January 2027, with results after 2028. US only. It will be the largest placebo-controlled LDN trial so far."
   },
   {
     "id": "recover-block-lc",
@@ -393,12 +393,66 @@
     "sponsor": "NIAID, US National Institutes of Health · RECOVER-TLC",
     "contact_name": "RECOVER central contact",
     "contact_email": "RECOVERTLCHelp@mail.nih.gov",
-    "contact_phone": "+1 301 496 4000",
+    "contact_phone": "+1 301 761 7948",
     "contact_url": "https://clinicaltrials.gov/study/NCT07947901",
     "registry_id": "NCT07947901",
     "registry_url": "https://clinicaltrials.gov/study/NCT07947901",
     "verified": true,
-    "notes": "Registered November 2026; expected to start December 2026. US only. Stellate ganglion block is unproven for Long COVID, and repeated clinic visits are a lot of travel if you have PEM."
+    "notes": "Registered November 2026; expected to start December 2026 but not yet open as of 18 December. US only. Stellate ganglion block is unproven for Long COVID, and repeated clinic visits are a lot of travel if you have PEM."
+  },
+  {
+    "id": "recover-tame-lc",
+    "name": "Tame-LC: semaglutide for Long COVID (US, NIH RECOVER-TLC)",
+    "title": "Tame-LC: A Phase 2b Randomized, Double-blind, Placebo-controlled Trial of Semaglutide in Persons Aged 12 to 70 Years With Long COVID",
+    "summary": "An NIH **placebo-controlled** trial of **semaglutide** (the medicine in Ozempic and Wegovy), given as a weekly injection for 6 months. The main measure is quality of life; fatigue, brain fog and post-exertional malaise are also being tracked. People whose ME/CFS began **before** COVID can't join.",
+    "intervention": "Weekly semaglutide injection, built up to 1.0 mg or 2.4 mg (or the highest dose tolerated), vs matching placebo for 6 months",
+    "phase": "Phase 2b, randomised, double-blind, placebo-controlled (target 774: 642 adults and 132 adolescents)",
+    "status": "not-yet",
+    "condition": "Long COVID",
+    "typeList": [
+      "Drug trial"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "locations": "Miami, Florida (the only site listed so far)",
+    "eligibility": "Ages 12–70, fluent in English or Spanish, with Long COVID that has limited daily life for at least 3 months and at least two new symptoms. Not eligible: ME/CFS, dysautonomia or a similar illness that began before COVID; type 1 diabetes; HbA1c above 7%; recent use of a GLP-1 medicine; BMI under 20 (adults); pregnancy; among other exclusions.",
+    "sponsor": "NIAID, US National Institutes of Health · RECOVER-TLC",
+    "contact_name": "RECOVER central contact",
+    "contact_email": "RECOVERTLCHelp@mail.nih.gov",
+    "contact_phone": "+1 301 761 7948",
+    "contact_url": "https://clinicaltrials.gov/study/NCT07958028",
+    "registry_id": "NCT07958028",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07958028",
+    "verified": true,
+    "notes": "Registered November 2026; expected to start 28 December 2026, with main data collection finishing in late 2028. US only. Semaglutide is unproven for Long COVID, and it can reduce appetite and cause weight loss."
+  },
+  {
+    "id": "son4pem",
+    "name": "SON4PEM: sonlicromanol for post-COVID with post-exertional malaise (Amsterdam)",
+    "title": "SON4PEM Study: Sonlicromanol in Post-COVID: A Randomized, Double-blind, Placebo-controlled, Phase II Trial",
+    "summary": "A Dutch **placebo-controlled** trial of **sonlicromanol**, an experimental medicine designed to support how cells make energy (mitochondria). It's for people with post-COVID illness who **have post-exertional malaise (PEM)**. The main measure is fatigue after 13 weeks.",
+    "intervention": "Sonlicromanol 90 mg twice daily for 13 weeks vs matching placebo",
+    "phase": "Phase 2, randomised, double-blind, placebo-controlled (target 80)",
+    "status": "recruiting",
+    "condition": "Long COVID",
+    "typeList": [
+      "Drug trial"
+    ],
+    "countries": [
+      "Netherlands"
+    ],
+    "locations": "Amsterdam UMC (AMC), Amsterdam",
+    "eligibility": "Age 18–65 with post-COVID condition confirmed by a doctor, PEM on the DSQ-PEM questionnaire, and a Bell disability score of 20–70. You must have been well before COVID and not been in hospital with it. Not eligible: some heart, gut and neurological conditions, BMI under 18.5 or over 35, pregnancy or breastfeeding, and a long list of medicines and supplements, so check the registry.",
+    "sponsor": "Amsterdam UMC · funded by ZonMw, with the drug's maker Khondrion as a partner",
+    "contact_name": "Dr Bastienne De Jonghe",
+    "contact_email": "postcovidtrials@amsterdamumc.nl",
+    "contact_phone": "+31 20 566 9111",
+    "contact_url": "",
+    "registry_id": "NCT07298005",
+    "registry_url": "https://clinicaltrials.gov/study/NCT07298005",
+    "verified": true,
+    "notes": "Recruiting since April 2026. One site, so you'd need to travel to Amsterdam. One of the few drug trials that requires PEM."
   },
   {
     "id": "pioneer",

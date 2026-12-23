@@ -95,10 +95,11 @@ Used for brain fog. A small Yale case series in Long COVID (12 people, 8 improve
 |---|---|---|
 | **Hyperbaric oxygen (HBOT)** | {% ev "observational" %} Charité{% ref "kim-2026-hbot" %} | Improvement in a published cohort of 30 who had **40 sessions**; the comparison with 20 sessions was presented at the Berlin conference. Expensive. |
 | **Vagus nerve stimulation** (at-home ear device) | Trial under way, recruitment closed | STIMPACT, Luxembourg{% ref "stimpact-nct" %} |
-| **Stellate ganglion block** | {% ev "adjacent" %} Trials starting | Long COVID only. The NIH's sham-controlled Block-LC trial (US) is expected to start in December 2026.{% ref "ctgov-recover-block-lc" %} |
+| **Stellate ganglion block** | {% ev "adjacent" %} Trials starting | Long COVID only. The NIH's sham-controlled Block-LC trial (US) was due to start in December 2026 but hadn't opened by 18 December.{% ref "ctgov-recover-block-lc" %} |
 | **rTMS** (magnetic brain stimulation) | {% ev "adjacent" %} Small pilot | Long COVID, 10 people, no results published{% ref "rtms-nct" %} |
 | **EECP** (external counterpulsation) | {% ev "adjacent" %} Small data | Long COVID, no control group{% ref "sathyamoorthy-2022" %} |
 | **Wearable magnetic device** (Fareon) | {% ev "adjacent" %} Small sham-controlled pilot (30 people), published Sept 2026 | Small improvements on some memory and attention tests in Long COVID; a larger trial is needed{% ref "canori-2026", "fareon-2026" %} |
+| **Red light therapy** (home LED lamp) | {% ev "open" %} Feasibility study (29 people), December 2026 | Tested whether people could manage it at home, not whether it works. Small improvements in some people, but there was no comparison group. Not yet peer-reviewed.{% ref "seton-2026-light-me-up" %} |
 | **Intermittent hypoxia-hyperoxia** (IHHT) | Placebo-controlled trial starting | REenergizeME, Aarhus, Denmark (women with ME/CFS){% ref "reenergizeme-nct" %} |
 
 See all [current trials](/research/trials/) and [2026 results](/research/results/).
