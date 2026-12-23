@@ -36,8 +36,12 @@ brief:
 
 ### Emerge Australia contact details
 
-{% callout "warn", "Services may change after 30 November 2026" %}
-Emerge Australia says the federal funding for its telehealth and support service ends on 30 November 2026, with no certainty yet of new funding. Check [emerge.org.au](https://emerge.org.au) for current services.{% ref "emerge-2026-funding" %}
+{% callout "warn", "Closed over Christmas" %}
+Emerge Australia is closed from **21 December 2026 to 4 January 2027**, and its services will run at limited capacity until the end of January.{% ref "emerge-2026-ceo-report-december" %} If you're in crisis, see [the numbers below](#in-a-crisis).
+{% endcallout %}
+
+{% callout "note", "Funding update" %}
+Emerge Australia's main federal grant application was unsuccessful, but the government is funding its patient services **until 30 June 2027** while talks about longer-term funding continue. Emerge says it will review how it delivers its support services over the coming months. Check [emerge.org.au](https://emerge.org.au) for current services.{% ref "emerge-2026-ceo-report-november" %}
 {% endcallout %}
 
 - **Phone:** [1800 865 321](tel:1800865321) or (03) 9529 1344
@@ -63,7 +67,7 @@ Some programmes still include **graded exercise therapy** or CBT framed as a cur
 
 ## New Australian guidelines
 
-The Federal Government has funded ($1.1 million) the NHMRC to develop **Australia's first clinical guideline for ME/CFS**. The evidence review runs to 2027, with a draft for public consultation expected in late 2027 and release around the end of 2027 or 2028.{% ref "butler-2024", "nhmrc-guideline-dev" %} In July 2026 the guideline committee agreed on **20 questions** the guideline will answer, covering diagnosis, management and care pathways, and discussed how it will cover young people.{% ref "nhmrc-2026-gdc-july" %} Until then, many Australian clinicians follow the UK's NICE guideline (2021) and the US CDC guidance, both of which move away from graded exercise.{% ref "nice-ng206", "cdc-mecfs" %}
+The Federal Government has funded ($1.1 million) the NHMRC to develop **Australia's first clinical guideline for ME/CFS**. The evidence review runs to 2027, with a draft for public consultation expected in late 2027 or early 2028. The NHMRC now says it expects to publish the final guideline in mid-2028.{% ref "butler-2024", "nhmrc-guideline-dev", "nhmrc-mecfs-communication" %} In July 2026 the guideline committee agreed on **20 questions** the guideline will answer, covering diagnosis, management and care pathways, and discussed how it will cover young people.{% ref "nhmrc-2026-gdc-july" %} Until then, many Australian clinicians follow the UK's NICE guideline (2021) and the US CDC guidance, both of which move away from graded exercise.{% ref "nice-ng206", "cdc-mecfs" %}
 
 ## In a crisis
 

@@ -2,7 +2,7 @@
 title: Severe & very severe ME/CFS
 seoTitle: "Severe ME/CFS: Care at Home and in Hospital (Australia)"
 description: What severe and very severe ME/CFS look like, the principles of good care at home, how to prepare for a hospital admission, feeding and nutrition, and support for carers in Australia.
-reviewed: 2026-09-30
+reviewed: 2026-12-23
 brief:
   - 'About **1 in 4** people with ME/CFS are housebound or bedbound at some point. A smaller group, perhaps **1 in 100**, are very severely affected: bedbound, unable to tolerate light, sound or touch, and sometimes unable to speak or swallow.'
   - 'The goal of care is **stabilisation, not activation**. Every interaction should be planned so its benefit outweighs the risk of making the person worse.'
@@ -130,7 +130,7 @@ Overseas, models are emerging: a Norwegian specialised unit for the most severel
 Caring for someone with severe ME/CFS is a full-time, often isolating job. Emerge Australia describes being an advocate as "a key role for the carer".{% ref "emerge-bedbound" %} Supports in Australia:
 
 - **Carer Gateway:** [1800 422 737](tel:1800422737), Monday–Friday 8am–5pm, for counselling, peer support, coaching, and **tailored support packages including planned respite**. For **emergency respite, call at any time**.{% ref "carer-gateway-respite" %}
-- **Carer Payment** (pension-rate income support for full-time carers) and **Carer Allowance** ($162.60 a fortnight). See [Centrelink & the DSP](/support/centrelink/).
+- **Carer Payment** (pension-rate income support for full-time carers) and **Carer Allowance** ($162.60 a fortnight, rising 3.9% on 1 January 2027). See [Centrelink & the DSP](/support/centrelink/).
 - **NDIS:** for people under 65 with permanent, significant disability. Severe ME/CFS is the strongest case for NDIS access; funded supports can include support workers, personal care, equipment (hoists, adjustable beds, wheelchairs), home modifications and OT. See [ME/CFS and the NDIS](/support/ndis/).
 - **Support at Home** (for people 65 and over) replaced Home Care Packages in November 2025; My Aged Care [1800 200 422](tel:1800200422). Residential respite of up to 63 days a year is available.{% ref "support-at-home", "myagedcare-respite" %}
 - **Emerge Australia's carer resources** and support groups.{% ref "emerge-carers" %}

@@ -2,7 +2,7 @@
 title: ME/CFS in children and teenagers
 seoTitle: "ME/CFS in Children & Teens: Symptoms, School & Recovery"
 description: How ME/CFS shows up in children and teenagers, how it's diagnosed, what recovery looks like, and how to handle school, exams and family supports in Australia.
-reviewed: 2026-10-01
+reviewed: 2026-12-23
 brief:
   - 'ME/CFS affects roughly **1 in 200 children and teenagers**, most often starting between **11 and 19**, and very often after glandular fever.'
   - 'Young people **want to go to school** but physically can''t. ME/CFS is not school refusal or anxiety, and it''s often mistaken for both.'
@@ -137,7 +137,7 @@ Every tertiary institution has a disability or accessibility service that can se
 
 ## Financial support for families
 
-- **Carer Allowance:** $162.60 a fortnight (not taxable, no assets test) for a parent providing daily care to a child with a medical condition; a Health Care Card is issued for the child.{% ref "sa-carer-allowance", "sa-carer-allowance-rates" %}
+- **Carer Allowance:** $162.60 a fortnight, rising 3.9% on 1 January 2027{% ref "dss-2026-january-indexation" %} (not taxable, no assets test) for a parent providing daily care to a child with a medical condition; a Health Care Card is issued for the child.{% ref "sa-carer-allowance", "sa-carer-allowance-rates" %}
 - **Child Disability Assistance Payment:** an automatic annual payment of up to $1,000 if you receive Carer Allowance for a child under 16 on 1 July.{% ref "sa-cdap" %}
 - **Carer Payment:** an income-support pension if caring stops you working; income and assets tested.{% ref "sa-carer-payment" %}
 - **Youth Allowance and the Disability Support Pension** for the young person themselves from 16. See [Centrelink & the DSP](/support/centrelink/).
