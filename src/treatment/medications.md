@@ -7,6 +7,7 @@ brief:
   - '**Low-dose naltrexone (LDN)** is cheap and generally safe. It **hasn''t yet been tested against a placebo in ME/CFS**. The first large placebo-controlled trial, in **Long COVID**, didn''t beat placebo on fatigue or any other outcome (full results October 2026, not yet peer-reviewed). Many people with ME/CFS report benefit, and Australian trials are now under way.'
   - '**Low-dose rapamycin** has the strongest early signal (74% improved), but **without a placebo group**.'
   - '**Pyridostigmine** has placebo-controlled data and is most relevant for **dizziness on standing**.'
+reviewed: 2026-12-29
 ---
 
 {% callout "warn", "Talk to your doctor" %}
@@ -49,7 +50,7 @@ Naltrexone at full dose (50 mg) blocks opioids and is used for alcohol and opioi
 - The Canadian trial only included **post-COVID** illness. People with classic ME/CFS, e.g. after glandular fever, may respond differently. It counts against LDN in Long COVID more than in ME/CFS.
 - It was too small to detect a benefit in a subgroup. Its other measures (pain, symptoms, steps, quality of life) didn't improve either, so this is a hope rather than a reason to expect benefit.
 - LDN is **cheap, generally safe and reversible**.
-- A much larger US placebo-controlled trial, **Brave-LC** (1,300 people aged 6–25 with Long COVID), was registered in November 2026.{% ref "ctgov-recover-brave-lc" %} See [trials](/research/trials/?country=United%20States).
+- A much larger US placebo-controlled trial, **Brave-LC** (1,300 people aged 6–25 with Long COVID), was launched in December 2026 and is due to start enrolling in January 2027.{% ref "nih-2026-brave-lc-launch", "ctgov-recover-brave-lc" %} See [trials](/research/trials/?country=United%20States).
 
 {% callout "note", "Our summary" %}
 **Unproven but promising in ME/CFS.** We won't know how well it works until placebo-controlled ME/CFS trials report. Some people clearly respond, and we can't yet predict who. A **three-month personal trial with a symptom log** is reasonable to discuss with your doctor. Set expectations at "maybe", not "83% chance". Don't let anyone sell it as *the* answer.
@@ -83,7 +84,15 @@ Naltrexone at full dose (50 mg) blocks opioids and is used for alcohol and opioi
 
 - At a **tiny fraction** of its psychiatric dose (0.2–2 mg a day), a Stanford clinic review found **74% of 101 patients** improved in fatigue, brain fog, sleep and PEM.{% ref "crosby-2021" %}
 - But in a large patient survey (3,925 people), more than half reported a positive effect while more than a fifth reported a negative one, and loss of effect over time is commonly reported.{% ref "eckey-2025" %}
-- The first placebo-controlled trial (**PAIS-AriSE**, Charité Berlin) is due to start in late 2026.{% ref "pais-arise-nct" %}
+- The first placebo-controlled trial (**PAIS-AriSE**, Charité Berlin) was reportedly cleared by German regulators in December 2026 but hadn't opened when we last checked.{% ref "pais-arise-nct" %}
+
+## JAK inhibitors {% ev "adjacent" %}
+
+- **What they are:** tablets that calm part of the immune system, including **abrocitinib**, **baricitinib** and **upadacitinib**. They're used for conditions such as eczema and rheumatoid arthritis.
+- **Why researchers are interested:** the immune pathway they block looked overactive in Long COVID, and was linked to fatigue.{% ref "barouch-2025-long-covid-inflammation" %}
+- **Evidence so far:** in a small placebo-controlled Long COVID trial (CLEAR-LC, about 46 people), abrocitinib appeared to ease severe fatigue. The results come from a conference talk in November 2026 and haven't been published.{% ref "ctgov-clear-lc", "sicktimes-recover-tlc-2026" %}
+- **Bigger trials are under way:** [LC-REVITALIZE](/research/trials/#lc-revitalize) (upadacitinib, 348 people) and [REVERSE-LC](/research/trials/#reverse-lc) (baricitinib, 550 people). Both are in Long COVID. We don't know of any trial in ME/CFS.
+- **The risks are serious.** Medicines regulators warn of serious infections, blood clots, heart attack, stroke and cancer, especially in older people, smokers and people with heart risks.{% ref "mhra-2023-jak-safety" %} The evidence isn't strong enough yet to justify that risk for ME/CFS outside a trial.
 
 ## Guanfacine + NAC {% ev "adjacent" %}
 
@@ -96,6 +105,8 @@ Used for brain fog. A small Yale case series in Long COVID (12 people, 8 improve
 | **Hyperbaric oxygen (HBOT)** | {% ev "observational" %} Charité{% ref "kim-2026-hbot" %} | Improvement in a published cohort of 30 who had **40 sessions**; the comparison with 20 sessions was presented at the Berlin conference. Expensive. |
 | **Vagus nerve stimulation** (at-home ear device) | Trial under way, recruitment closed | STIMPACT, Luxembourg{% ref "stimpact-nct" %} |
 | **Stellate ganglion block** | {% ev "adjacent" %} Trials starting | Long COVID only. The NIH's sham-controlled Block-LC trial (US) was due to start in December 2026 but hadn't opened by 18 December.{% ref "ctgov-recover-block-lc" %} |
+| **Tirzepatide and semaglutide** (Mounjaro, Ozempic) | {% ev "adjacent" %} Large placebo-controlled trials under way | Long COVID only, no results yet. [LoCITT-T](/research/trials/#locitt-t) (tirzepatide, more than 1,000 people) should report in 2027.{% ref "vogel-2026-locitt-t" %} They reduce appetite and cause weight loss, which can be a problem if you already struggle to eat enough. |
+| **PP-007** (oxygen-carrying infusion) | Trial planned for mid-2027 | Aimed at recovery from PEM in people with ME/CFS. [No ME/CFS results yet](/research/trials/#pp-007).{% ref "chroniclebio-2026-pp007" %} |
 | **rTMS** (magnetic brain stimulation) | {% ev "adjacent" %} Small pilot | Long COVID, 10 people, no results published{% ref "rtms-nct" %} |
 | **EECP** (external counterpulsation) | {% ev "adjacent" %} Small data | Long COVID, no control group{% ref "sathyamoorthy-2022" %} |
 | **Wearable magnetic device** (Fareon) | {% ev "adjacent" %} Small sham-controlled pilot (30 people), published Sept 2026 | Small improvements on some memory and attention tests in Long COVID; a larger trial is needed{% ref "canori-2026", "fareon-2026" %} |

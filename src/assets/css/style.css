@@ -359,6 +359,7 @@ h2 .ev, h3 .ev, h4 .ev { margin-left: .4rem; }
 .chip-au { background: var(--accent-soft); color: var(--accent); }
 .item-card h3 { margin: 0 0 .35rem; font-size: 1.25rem; }
 .item-card p { margin-bottom: .6rem; }
+.item-why { background: var(--brand-soft); border-radius: var(--radius-sm); padding: .65rem .85rem; font-size: .97rem; }
 .item-meta { display: grid; gap: .25rem .9rem; grid-template-columns: max-content 1fr; font-size: .94rem; margin: .7rem 0; }
 .item-meta dt { font-weight: 700; color: var(--muted); }
 .item-meta dd { margin: 0; }

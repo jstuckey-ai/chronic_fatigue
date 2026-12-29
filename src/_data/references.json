@@ -3795,5 +3795,95 @@
   "url": "https://nhmrc.gov.au/health-advice/me-cfs/communication",
   "type": "report",
   "note": "Draft for consultation by late 2027 or early 2028; publication anticipated mid-2028"
+ },
+ "sicktimes-recover-tlc-2026": {
+  "title": "Live blog: RECOVER-TLC third annual workshop shares updates on Long COVID clinical trials",
+  "author": "The Sick Times",
+  "journal": null,
+  "year": 2026,
+  "url": "https://thesicktimes.org/2026/11/04/live-blog-recover-tlc-third-annual-workshop-shares-updates-on-long-covid-clinical-trials/",
+  "type": "news",
+  "note": "4–5 Nov 2026. CLEAR-LC (abrocitinib): 46 people; fatigue scores up about 10 points on 50 mg and 11–12 on 100 mg; no p-values reported"
+ },
+ "healthrising-2026-trials-update": {
+  "title": "Glimmers of hope: a Long COVID / ME/CFS clinical trials update",
+  "author": "Health Rising",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.healthrising.org/blog/2026/12/10/glimmers-hope-long-covid-me-cfs-clinical-update/",
+  "type": "news",
+  "note": "10 Dec 2026. Says the abrocitinib gain shrinks once the placebo group's improvement (about 5 points) is taken off; upadacitinib results expected early 2027"
+ },
+ "ctgov-clear-lc": {
+  "title": "CLEAR-LC: abrocitinib in adults with severe fatigue from Long COVID (NCT06597396)",
+  "author": "Beth Israel Deaconess Medical Center",
+  "journal": "ClinicalTrials.gov",
+  "year": 2024,
+  "url": "https://clinicaltrials.gov/study/NCT06597396",
+  "type": "registry",
+  "note": "Phase 2a, randomised, double-blind, three arms"
+ },
+ "barouch-2025-long-covid-inflammation": {
+  "title": "Long COVID involves activation of proinflammatory and immune exhaustion pathways",
+  "author": "Barouch DH et al.",
+  "journal": null,
+  "year": 2025,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12764429/",
+  "type": "observational",
+  "note": "Found the JAK-STAT and IL-6 immune pathways overactive in Long COVID, and linked them to fatigue"
+ },
+ "ctgov-lc-revitalize": {
+  "title": "LC-REVITALIZE: upadacitinib and pirfenidone vs placebo for Long COVID (NCT06928272)",
+  "author": "Fraser DD, Western University",
+  "journal": "ClinicalTrials.gov",
+  "year": 2025,
+  "url": "https://clinicaltrials.gov/study/NCT06928272",
+  "type": "registry",
+  "note": "Phase 3, target 348, seven countries; recruiting when last updated 6 Oct 2026"
+ },
+ "mhra-2023-jak-safety": {
+  "title": "Janus kinase (JAK) inhibitors: new measures to reduce risks of major cardiovascular events, malignancy, venous thromboembolism, serious infections and increased mortality",
+  "author": "UK Medicines and Healthcare products Regulatory Agency",
+  "journal": null,
+  "year": 2023,
+  "url": "https://www.gov.uk/drug-safety-update/janus-kinase-jak-inhibitors-new-measures-to-reduce-risks-of-major-cardiovascular-events-malignancy-venous-thromboembolism-serious-infections-and-increased-mortality",
+  "type": "report",
+  "note": "Covers abrocitinib, baricitinib, upadacitinib and filgotinib"
+ },
+ "vogel-2026-locitt-t": {
+  "title": "Insights from a double-blind, randomized, direct-to-participant intervention trial for Long COVID (preprint)",
+  "author": "Moore Vogel J, Topol EJ et al.",
+  "journal": "medRxiv",
+  "year": 2026,
+  "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360832v1.full.pdf",
+  "type": "adjacent",
+  "note": "Design and enrolment of LoCITT-T (tirzepatide, NCT07128082): 1,058 enrolled; no treatment results yet"
+ },
+ "chroniclebio-2026-pp007": {
+  "title": "ChronicleBio and Prolong Pharmaceuticals announce partnership to evaluate PP-007 in ME/CFS (press release)",
+  "author": "ChronicleBio",
+  "journal": null,
+  "year": 2026,
+  "url": "https://chroniclebio.com/news/chroniclebio-and-prolong-pharmaceuticals-announce-partnership-to-evaluate-pp-007-in-myalgic-encephalomyelitis-chronic-fatigue-syndrome",
+  "type": "news",
+  "note": "12 Nov 2026: planned Phase 2a, at least 40 people; first dosing mid-2027; safety and efficacy in ME/CFS not established"
+ },
+ "nih-2026-brave-lc-launch": {
+  "title": "NIH begins first large U.S. trial of potential Long COVID treatment in youth",
+  "author": "US National Institutes of Health",
+  "journal": null,
+  "year": 2026,
+  "url": "https://www.nih.gov/news-and-media/news/nih-begins-first-large-us-trial-potential-long-covid-treatment-youth",
+  "type": "news",
+  "note": "21 Dec 2026: Brave-LC, about 1,300 people aged 6–25 at about 120 US sites"
+ },
+ "slaughter-2026-biobank-gwas": {
+  "title": "Seven replicated genomic associations of myalgic encephalomyelitis/chronic fatigue syndrome: a biobank study (preprint)",
+  "author": "Slaughter J, Ponting CP et al.",
+  "journal": "medRxiv",
+  "year": 2026,
+  "url": "https://doi.org/10.64898/2026.09.09.26362115",
+  "type": "observational",
+  "note": "1,268 UK Biobank cases; seven variants repeated in separate biobank groups, none in DecodeME; not yet peer-reviewed"
  }
 }
