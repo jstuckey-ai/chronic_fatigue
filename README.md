@@ -33,7 +33,7 @@ npm run preview    # full build including the search index, served at http://loc
 
 ### Updating trials
 
-Each entry in `trials.json` becomes a card on `/research/trials/`. `status` must be one of `recruiting`, `not-yet`, `active`, `invite` or `unknown`. Set `verified` to `false` to show a "not yet confirmed" note. The country and type filters build themselves from the data.
+Each entry in `trials.json` becomes a card on `/research/trials/`. `status` must be one of `recruiting`, `not-yet`, `active`, `invite`, `completed` or `unknown`. Give every entry a `why`: one to three plain sentences on why the study is useful to people with ME/CFS, including its limits. It shows as "Why it's useful" on the card. Set `verified` to `false` to show a "not yet confirmed" note. The country and type filters build themselves from the data.
 
 ### Updating conferences
 

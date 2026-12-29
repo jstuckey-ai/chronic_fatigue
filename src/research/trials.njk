@@ -3,13 +3,13 @@ seoTitle: "ME/CFS Clinical Trials Recruiting Now: Australia & Worldwide"
 hideReadTime: true
 title: Clinical trials & studies
 description: ME/CFS and related trials and studies recruiting or under way around the world, with eligibility and who to contact about taking part.
-reviewed: 2026-12-23
+reviewed: 2026-12-29
 brief:
   - Filter by **country, status and type** to find studies you might be able to join.
-  - Each listing shows **who to contact**. Always check the official registry page for the latest details.
+  - Each listing says **why the study is useful** and **who to contact**. Always check the official registry page for the latest details.
   - Some **Long COVID** trials are included where they're relevant to ME/CFS.
   - Trials change often. If a contact doesn't work, try the registry link.
-  - Contacts were checked against official registries on **18 December 2026**.
+  - Contacts were checked against official registries on **18 December 2026**. Five studies were added on 29 December; two of those aren't on a registry yet.
 ---
 {%- set statusLabels = { "recruiting": "Recruiting", "not-yet": "Not yet recruiting", "active": "Under way, not recruiting", "invite": "By invitation", "completed": "Completed", "unknown": "Status unclear" } -%}
 {%- set countries = trials | flatMap("countries") | unique -%}
@@ -65,6 +65,7 @@ brief:
       <h3 id="{{ t.id }}">{{ t.name }}</h3>
       {% if t.title %}<p class="muted small">{{ t.title }}</p>{% endif %}
       <p>{{ t.summary | md | safe }}</p>
+      {% if t.why %}<p class="item-why"><strong>Why it's useful:</strong> {{ t.why | md | safe }}</p>{% endif %}
       <dl class="item-meta">
         {% if t.intervention %}<dt>Testing</dt><dd>{{ t.intervention | md | safe }}</dd>{% endif %}
         {% if t.phase %}<dt>Design</dt><dd>{{ t.phase }}</dd>{% endif %}
